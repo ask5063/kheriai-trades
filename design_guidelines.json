@@ -1,0 +1,151 @@
+{
+  "identity": {
+    "name": "KHERIAITrades",
+    "persona": "The Institutional Edge",
+    "tone": "Professional, Authoritative, High-Precision, Cyber-Fintech",
+    "emotional_goal": "Trust, Speed, Clarity, Alpha",
+    "theme_mode": "dark"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-4xl font-bold tracking-tight",
+      "h3": "text-2xl font-semibold tracking-normal",
+      "body": "text-base leading-relaxed text-slate-300",
+      "caption": "text-sm text-slate-500 font-medium",
+      "mono_lg": "text-xl font-mono tracking-tight",
+      "mono_sm": "text-xs font-mono text-slate-400"
+    },
+    "imports": [
+      "@fontsource/outfit",
+      "@fontsource/manrope",
+      "@fontsource/jetbrains-mono"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#020617",
+      "foreground": "#f8fafc",
+      "card": "rgba(15, 23, 42, 0.6)",
+      "card_foreground": "#f8fafc",
+      "popover": "#0f172a",
+      "popover_foreground": "#f8fafc",
+      "primary": "#3b82f6",
+      "primary_foreground": "#ffffff",
+      "secondary": "#1e293b",
+      "secondary_foreground": "#f8fafc",
+      "muted": "#0f172a",
+      "muted_foreground": "#64748b",
+      "accent": "#10b981",
+      "accent_foreground": "#ffffff",
+      "destructive": "#ef4444",
+      "destructive_foreground": "#ffffff",
+      "border": "#1e293b",
+      "input": "#1e293b",
+      "ring": "#3b82f6"
+    },
+    "gradients": {
+      "primary": "bg-gradient-to-r from-emerald-500 to-cyan-500",
+      "glow": "shadow-[0_0_20px_rgba(59,130,246,0.5)]",
+      "glass": "bg-slate-950/50 backdrop-blur-xl border border-white/10"
+    },
+    "semantic": {
+      "bull": "#10b981",
+      "bear": "#ef4444",
+      "neutral": "#64748b",
+      "warning": "#f59e0b"
+    }
+  },
+  "layout_strategy": {
+    "dashboard": {
+      "type": "bento_grid_dense",
+      "grid_cols": "grid-cols-1 md:grid-cols-4 lg:grid-cols-12",
+      "gap": "gap-3",
+      "padding": "p-4 md:p-6"
+    },
+    "landing": {
+      "type": "hero_asymmetric",
+      "max_width": "max-w-7xl mx-auto",
+      "spacing": "py-20 md:py-32"
+    },
+    "navigation": {
+      "type": "sidebar_collapsible",
+      "style": "glass_panel"
+    }
+  },
+  "components": {
+    "buttons": {
+      "default": "h-10 px-4 py-2 bg-primary text-primary-foreground hover:bg-primary/90 rounded-md font-medium transition-all duration-200",
+      "outline": "border border-input bg-transparent hover:bg-accent hover:text-accent-foreground",
+      "glow": "bg-gradient-to-r from-emerald-500 to-cyan-500 text-white shadow-[0_0_15px_rgba(16,185,129,0.4)] hover:shadow-[0_0_25px_rgba(16,185,129,0.6)] transition-all duration-300 border-none"
+    },
+    "cards": {
+      "default": "rounded-xl border border-white/5 bg-card/50 backdrop-blur-md shadow-sm",
+      "hover": "hover:border-white/10 hover:bg-card/70 transition-all duration-300"
+    },
+    "charts": {
+      "library": "recharts",
+      "style": "minimalist",
+      "grid": "false",
+      "tooltip_style": "bg-slate-900 border border-slate-700 rounded-lg shadow-xl text-xs"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-md bg-opacity-70",
+    "noise_texture": "opacity-5 mix-blend-overlay pointer-events-none fixed inset-0 z-50 bg-[url('https://grainy-gradients.vercel.app/noise.svg')]",
+    "borders": "border border-white/5",
+    "shadows": "shadow-lg shadow-black/40"
+  },
+  "media": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1634730336473-8b8ab5f1796d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxuZW9uJTIwYWJzdHJhY3QlMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3MzEzNTQ3Mnww&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract blue/red neon data visualization background"
+      },
+      {
+        "category": "feature_trading_desk",
+        "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwyfHxmdXR1cmlzdGljJTIwdHJhZGluZyUyMGRhdGElMjB2aXN1YWxpemF0aW9ufGVufDB8fHx8MTc3MzEzNTQ2Nnww&ixlib=rb-4.1.0&q=85",
+        "description": "Laptop with performance analytics graphs"
+      },
+      {
+        "category": "bull_market_symbol",
+        "url": "https://images.unsplash.com/photo-1764735904830-28f8826828ca?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwyfHxmaW5hbmNpYWwlMjBidWxsJTIwbWFya2V0fGVufDB8fHx8MTc3MzEzNTQ3MXww&ixlib=rb-4.1.0&q=85",
+        "description": "Charging bull statue"
+      },
+      {
+        "category": "office_context",
+        "url": "https://images.pexels.com/photos/159839/office-home-house-desk-159839.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Clean modern workspace"
+      }
+    ]
+  },
+  "motion": {
+    "micro_interactions": "transition-all duration-200 ease-out",
+    "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-500",
+    "hover_lift": "hover:-translate-y-1 hover:shadow-lg"
+  },
+  "instructions_to_main_agent": [
+    "FORCE DARK MODE: Set 'dark' class on the html/body tag by default.",
+    "USE SHADCN CAREFULLY: Do not use default white backgrounds. Override with 'bg-slate-950/50' for glass effect.",
+    "NO INTER FONT: Use Outfit for headings and Manrope for body. Install via @fontsource or Google Fonts.",
+    "DATA DENSITY: In dashboard views, reduce padding to 'p-2' or 'p-3' inside cards to fit more data. Use 'text-xs' for secondary metrics.",
+    "COLOR SAFETY: Do not use pure red/green. Use Emerald-500 and Rose-500/Red-500 for better accessibility on dark backgrounds.",
+    "CHARTING: Use Recharts. Ensure tooltips are styled dark (slate-900). Hide grid lines (stroke-opacity: 0.1).",
+    "MOBILE FIRST: Ensure the sidebar collapses to a bottom nav or hamburger menu on mobile.",
+    "TEST_IDS: Add 'data-testid' to all interactive elements."
+  ],
+  "universal_guidelines": [
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Subtle grain textures, noise overlays, custom cursors.",
+    "Use 'sonner' for toasts."
+  ]
+}
